@@ -13,6 +13,7 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 from pathlib import Path
 import os
 
+
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
@@ -21,12 +22,13 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 # See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = 'django-insecure-f-1oe!x)v@ed1rb_1fi%9a37bz+i*0p#jo85c==c4xw4=3xg&d'
+SECRET_KEY='django-insecure-f-1oe!x)v@ed1rb_1fi%9a37bz+i*0p#jo85c==c4xw4=3xg&d'
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ["*"]
+
+ALLOWED_HOSTS = []
 
 
 # Application definition
@@ -150,3 +152,6 @@ JAZZMIN_SETTINGS = {
         {"name": "Обратно на сайт", "url": "/", "new_window": True},
     ],
 }
+
+# Для Railway
+CSRF_TRUSTED_ORIGINS = ['https://*.railway.app']
